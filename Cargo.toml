@@ -6,3 +6,7 @@ edition = "2024"
 [[bin]]
 name = "d1"
 path = "d1/sol.rs"
+
+[[bin]]
+name = "d2"
+path = "d2/sol.rs"
