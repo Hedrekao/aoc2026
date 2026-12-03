@@ -10,3 +10,7 @@ path = "d1/sol.rs"
 [[bin]]
 name = "d2"
 path = "d2/sol.rs"
+
+[[bin]]
+name = "d3"
+path = "d3/sol.rs"
