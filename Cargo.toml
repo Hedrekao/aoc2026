@@ -22,3 +22,7 @@ path = "d4/sol.rs"
 [[bin]]
 name = "d5"
 path = "d5/sol.rs"
+
+[[bin]]
+name = "d6"
+path = "d6/sol.rs"

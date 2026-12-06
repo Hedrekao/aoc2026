@@ -86,6 +86,7 @@ fn solve(buttons: &[Button], is_part2: bool) -> usize {
     let mut visited: HashSet<usize> = HashSet::new();
     visited.insert(0);
 
+
     let mut frontier: HashSet<usize> = HashSet::new();
     frontier.insert(0);
 
