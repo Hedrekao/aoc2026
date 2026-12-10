@@ -39,5 +39,9 @@ path = "d8/sol.rs"
 name = "d9"
 path = "d9/sol.rs"
 
+[[bin]]
+name = "d10"
+path = "d10/sol.rs"
+
 [dependencies]
 z3 = "0.25.0"
